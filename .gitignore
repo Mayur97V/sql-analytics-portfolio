@@ -1,0 +1,12 @@
+# Data files (download from Kaggle — not committed to repo)
+data/*.csv
+data/*.db
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
